@@ -3,7 +3,7 @@ title: "Área Ministerial - Pastorado"
 type: "pilar"
 area: "ministerial"
 created: 2026-09-11
-updated: 2026-09-18
+updated: 2026-11-29
 tags:
   - ministerio
   - pastorado
@@ -25,6 +25,9 @@ Página principal de la **Labor Pastoral y Ministerial**.
 - [Subagente Pastoral Assistant](../agents/pastoral_assistant.md)
 
 ## 📌 Estudios Bíblicos & Sistemas de Productividad
+- [[estudio-exegesis-filipenses-4-19-la-garantia-de-la-provision|Estudio Exegético & Teológico: Filipenses 4:19 — La Garantía de la Provisión Física y el Dios que Colma el Vacío]]: Deconstrucción de *Plēroō*, contexto de Filipos (Lidia, carcelero, Evodia y Síntique) y la escala de Sus riquezas en gloria.
+- [[estudio-mayordomia-sistemas-y-estatura-espiritual|Teología de la Mayordomía: Sistemas, Capacidad Interior y Estatura en Cristo]]: Diálogo exegético entre Hábitos Atómicos, Mente Millonaria y el Evangelio.
+- [[estudio-identidad-en-cristo-reinar-en-vida-y-amor-propio|Identidad en Cristo, Reinar en Vida y el Amor Propio Redimido]]: Teología de la ciudadanía celestial y gobierno espiritual.
 - [[devocional-mente-enfocada-dios-da-la-victoria|Devocional: Mente Enfocada sin Ver Resultados — Dios Da la Victoria (Proverbios 21:31 / 1 Corintios 15:58)]]: Cómo mantener el enfoque y la paz en la soberanía divina.
 - [[estudio-actitud-ante-el-estres-filipenses-4|Actitud Espiritual y Mental ante el Estrés y la Presión (Filipenses 4:6-7)]]: Estudio exegético y antídoto triple.
 - [[sistema-productividad-pastor-ingeniero|Sistema de Productividad del Pastor-Ingeniero]]: Sistema 24/7 OS de alta densidad.
