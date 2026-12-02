@@ -12,6 +12,17 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
+## [2026-12-01] feat/el-cuadre-sprint-1 | Arranque del Proyecto en Desktop (`el-cuadre`) & Sprint 1 (Bot Multimodal + Inbox)
+- **Áreas**: 🚀 proyectos, 💰 finanzas (bitácora en `2brain`, código en `C:\Users\vmontoyaMG\Desktop\el-cuadre`)
+- **Agentes Responsables**: 🖤 **Kakuzu**, 💀 **Hidan** & 🤵 **ALFRED**
+- **Resumen Ejecutivo**:
+  - Creación del repositorio de proyecto independiente `C:\Users\vmontoyaMG\Desktop\el-cuadre` con estructura `bot/` (copia modular de `telegram_bot.py`) y `mobile/` (listo para Sprint 2 en Flutter).
+  - Implementación de `bot/el_cuadre_ingestor.py` (**EP-01: US-01, US-02, US-03**) sin dependencias externas (Python stdlib):
+    * **US-01**: Extractor Gemini Vision para capturas de Pago Móvil venezolano (Banesco, BDV, Mercantil, etc.) mediante handler `photo`.
+    * **US-02**: Extractor multimodal para notas de voz y comandos rápidos (`/gasto`, `/ingreso`, `/cuadre`).
+    * **US-03**: Buzón Inbox SQLite idempotente (`UNIQUE(external_id)`) con aritmética `Decimal` escalada (`x 10_000`, cero `float`) y servidor HTTP ligero (`GET /inbox`, `POST /ack`, `GET /health`).
+  - Suite de pruebas unitarias en `bot/tests/test_el_cuadre_ingestor.py` ejecutada y aprobada.
+
 ## [2026-12-01] feat/el-cuadre-plan-desarrollo | Plan de Desarrollo Formal (5 Épicas, 13 US Gherkin, 52 SP)
 - **Áreas**: 🚀 proyectos, 💰 finanzas (exclusivamente en `2brain` personal)
 - **Agentes Responsables**: ☁️ **Pain (`pain-pm`)** & 🤵 **ALFRED**
