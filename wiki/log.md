@@ -12,6 +12,13 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
+## [2026-12-01] feat/el-cuadre-plan-desarrollo | Plan de Desarrollo Formal (5 Épicas, 13 US Gherkin, 52 SP)
+- **Áreas**: 🚀 proyectos, 💰 finanzas (exclusivamente en `2brain` personal)
+- **Agentes Responsables**: ☁️ **Pain (`pain-pm`)** & 🤵 **ALFRED**
+- **Resumen Ejecutivo**:
+  - Creación de [`wiki/proyectos/el-cuadre-plan-desarrollo.md`](proyectos/el-cuadre-plan-desarrollo.md) con el backlog completo de **El Cuadre — Tu Flow Personal**: 5 Épicas (`EP-01` a `EP-05`), 13 Historias de Usuario en Gherkin (`US-01` a `US-13`, **52 SP**), Matriz de Riesgos, Definición de Done (DoD) y cronograma en 3 Micro-Sprints (10 días MVP + 21 días de validación).
+  - Indexado en `wiki/index.md` y preparado para sincronización en GitHub (`origin/master`).
+
 ## [2026-12-01] feat/el-cuadre-viabilidad-y-stack-flutter | Estudio de Viabilidad Comercial & Arquitectura Flutter Offline-First (Akatsuki)
 - **Áreas**: 🚀 proyectos, 💰 finanzas (exclusivamente en `2brain` personal)
 - **Agentes Responsables**: 🎭 **Tobi (`tobi-marketing`)**, 🦈 **Kisame (`kisame-mobile`)** & 🤵 **ALFRED**

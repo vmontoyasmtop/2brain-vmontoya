@@ -84,6 +84,7 @@ Catálogo central de **2brain** (Optimizado para VS Code + Foam), organizado fí
 ### 🚀 3. Proyectos (Software Independiente)
 - [[pilar-proyectos|Área Proyectos - Software Independiente]]: Índice general de proyectos.
 - [[flujo-cero-finanzas-personales|Proyecto: El Cuadre (Zero-Friction Cashflow)]]: Ecosistema de control financiero personal y familiar móvil sin fricción (fijos vs. variables, multimoneda USD/VES/USDT y registro por audio/bot).
+  - [[el-cuadre-plan-desarrollo|Plan de Desarrollo (Pain): El Cuadre — Tu Flow Personal]]: 5 Épicas, 13 Historias de Usuario Gherkin (52 SP), 3 Micro-Sprints (10 días MVP) y compuerta de validación de 21 días.
   - [[el-cuadre-viabilidad-negocio-y-stack-flutter|Estudio de Viabilidad, Negocio & Stack Flutter: El Cuadre]]: Veredicto comercial de Tobi (Micro-SaaS Bot-First, pricing, validación 21 días) y arquitectura Flutter offline-first de Kisame (Drift/SQLite, Riverpod, `Decimal`/`Money`, `home_widget`).
   - [[analisis-rea-chekea-control-financiero-sin-friccion|Benchmark REA: Chekea (Cheqea)]]: Deconstrucción de arquitectura y análisis de rentabilidad/mercado de aplicaciones financieras.
 - [[brotapp|Proyecto: Brotapp]]: App móvil en React Native & Expo SDK 57.
