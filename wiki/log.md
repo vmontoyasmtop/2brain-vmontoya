@@ -12,6 +12,15 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
+## [2026-12-01] feat/el-cuadre-viabilidad-y-stack-flutter | Estudio de Viabilidad Comercial & Arquitectura Flutter Offline-First (Akatsuki)
+- **Áreas**: 🚀 proyectos, 💰 finanzas (exclusivamente en `2brain` personal)
+- **Agentes Responsables**: 🎭 **Tobi (`tobi-marketing`)**, 🦈 **Kisame (`kisame-mobile`)** & 🤵 **ALFRED**
+- **Resumen Ejecutivo**:
+  - Creación del documento maestro [`wiki/proyectos/el-cuadre-viabilidad-negocio-y-stack-flutter.md`](proyectos/el-cuadre-viabilidad-negocio-y-stack-flutter.md) consolidando el dictamen de negocio y la arquitectura móvil en Flutter para **El Cuadre**.
+  - **Viabilidad & Oportunidad (Tobi)**: 10/10 para uso personal/familiar; 7.5/10 como Micro-SaaS *"Bot-First"* en VE/LATAM (Freemium + Bot IA $2.99–$4.99/mes o Pase Fundador $14.99–$19.99), descartando app B2C genérica en Play Store. Definido plan de validación de 21 días iniciando por *dogfooding* en Telegram.
+  - **Stack & Arquitectura Flutter (Kisame)**: Flutter 3.24+/3.27+ (Impeller), `flutter_riverpod`, `drift` (SQLite ACID reactivo, descartando Isar/ObjectBox), `decimal` + Value Object `Money` con enteros escalados `x 10_000` (cero `double`), `home_widget` 1-Tap, sincronización por buzón asíncrono (`external_id` único para evitar conflicto con el bot). APK estimado de **11–14 MB** (`arm64-v8a`) y MVP de **7–10 días**.
+  - Indexado en `wiki/index.md` manteniendo toda la bitácora fuera de `2brain-MG`.
+
 ## [2026-11-27] doc/clase-preadolescentes-siembra-cosecha | Planificación de Clase Dinámica Gálatas 6:6-8
 - **Áreas**: ⛪ ministerial
 - **Agentes Responsables**: ⛪ **Pastoral Assistant** & 🤵 **ALFRED**
