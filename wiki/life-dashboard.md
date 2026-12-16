@@ -19,6 +19,9 @@ Tablero de control ejecutivo para **Victor Montoya** en **Master Group**, concen
 
 ## ⚡ Estado de Proyectos y Enfoque Activo (Noviembre 2026)
 
+### 📅 Próxima Jornada (16-Dic-2026)
+- [ ] ☁️ **Arrancar Sprint 0 de INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker** — [[invst-smartops-nx-docker-plan]]: confirmar D1–D6, crear repo privado `invst-smartops`, scaffold Nx, Docker base, CI, ADR, matriz de paridad y plan ETL.
+
 ### 🔔 Recordatorios y Bloques Agendados (Alertas Push 15 min antes)
 - [ ] **04-Nov 08:00 PM** — 🦈 **Sesión Nocturna SmartOps / El Cuadre Marchador Mobile (US-19)** ([Evento en Google Calendar `t50op5t36grfs632jin8o46074`](https://www.google.com/calendar/event?eid=dDUwb3A1dDM2Z3JmczYzMmppbjhvNDYwNzQgdm1vbnRveWEuc21hcnRvcHN2ZUBt) | [Subtarea ClickUp `86bcxuxe1`](https://app.clickup.com/t/86bcxuxe1)): Continuar implementación de las **8 pantallas móviles generadas en Google Stitch** (4 vistas de POS Móvil: Venta en Pasillo, Pesaje Criollo *"Dame X Bs/$"*, Ticket & Marchar a Caja Principal y Cobro Móvil con Pago Móvil QR; + 4 vistas Operativas: Escáner por Cámara, Marcado Bimoneda `$/Bs`, Recepción/Conteo Offline-First SQLite y Cola de Etiquetas Bluetooth `50x30mm`) junto a **Kisame** (Flutter) y **Kakuzu** (NestJS LAN Sync).
 

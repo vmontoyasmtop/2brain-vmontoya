@@ -1,9 +1,9 @@
-﻿---
+---
 title: "Índice Maestro del Segundo Cerebro (Wiki Index)"
 type: "index"
 area: "index"
 created: 2026-09-11
-updated: 2026-11-29
+updated: 2026-12-16
 tags:
   - index
   - wiki
@@ -162,6 +162,8 @@ Catálogo central de **2brain** (Optimizado para VS Code + Foam), organizado fí
   - 🖼️ [`stitch_smartops_landing_web.png`](file:///C:/Users/vmont/OneDrive/Desktop/2brain-vmontoya/wiki/proyectos/assets/stitch_smartops_landing_web.png): Captura 4K oficial de Google Stitch para Landing Web.
   - 🖼️ [`stitch_smartops_profile_booking.png`](file:///C:/Users/vmont/OneDrive/Desktop/2brain-vmontoya/wiki/proyectos/assets/stitch_smartops_profile_booking.png): Captura 4K oficial de Google Stitch para Perfil y Booking.
   - 🖼️ [`stitch_smartops_admin_dashboard.png`](file:///C:/Users/vmont/OneDrive/Desktop/2brain-vmontoya/wiki/proyectos/assets/stitch_smartops_admin_dashboard.png): Captura 4K oficial de Google Stitch para Dashboard Ejecutivo.
+  - [[smartops-github-audit-pain|☁️ Auditoría Pain: Inventario GitHub de Arbitraje, Trading y Quant]]: Auditoría de 8 repositorios privados (~41,300 LOC, 111 commits), 10 hallazgos transversales (credenciales MT5 expuestas, rendimientos garantizados sin respaldo), activos reutilizables y backlog de 68 SP en 4 sprints.
+  - [[invst-smartops-nx-docker-plan|Plan Akatsuki: INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker]]: Migración de la plataforma de préstamos e inversiones a Nx + NestJS + Next.js + PostgreSQL/Prisma + Docker, con roadmap de 6 sprints y 158 SP.
 - [[api-gateway|Proyecto: API Gateway Core]]: Microservicio Gateway NestJS & AWS S3.
 
 ### ⛪ 4. Ministerial (Pastorado & Teología)

@@ -1,9 +1,9 @@
-﻿---
+---
 title: "📜 Registro de Actividad (Log Chronological)"
 type: "log"
 area: "log"
 created: 2026-09-11
-updated: 2026-09-18
+updated: 2026-12-16
 tags:
   - 
 ---
@@ -11,6 +11,29 @@ tags:
 # 📜 Registro de Actividad (Log Chronological)
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
+
+## [2026-12-16] chore/plan-pushed | Plan INVST SmartOps subido a GitHub para trabajo remoto
+- **Áreas**: 🚀 `proyectos`
+- **Agente Responsable**: 🤵 **ALFRED**
+- **Acciones**:
+  1. Subidos el plan [[invst-smartops-nx-docker-plan]] y la auditoría [[smartops-github-audit-pain]] a `origin/master` para acceso desde el equipo de trabajo.
+  2. Actualizados los enlaces en [[index]], [[pilar-proyectos]] y [[life-dashboard]].
+  3. Pendiente de El Señor: confirmar D1–D6 antes de arrancar el Sprint 0 el 2026-12-16.
+
+## [2026-12-15] chore/plan-saved | Plan INVST SmartOps guardado para ejecución el 2026-12-16
+- **Áreas**: 🚀 `proyectos`
+- **Agente Responsable**: 🤵 **ALFRED**
+- **Acciones**:
+  1. Guardado el plan [[invst-smartops-nx-docker-plan]] en `wiki/proyectos/` y enlazado en [[life-dashboard]] como pendiente de la próxima jornada (16-dic-2026).
+  2. Pendiente de El Señor: confirmar D1–D6 antes de arrancar el Sprint 0.
+
+## [2026-12-15] plan/invst-smartops-nx-docker | Plan Akatsuki: INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Agentes Responsables**: ☁️ Pain, 🐍 Orochimaru, 💍 Frodo & 🤵 ALFRED
+- **Resumen Ejecutivo**:
+  1. Creado el plan [[invst-smartops-nx-docker-plan]]: monorepo Nx 23 + npm workspaces, `api-gateway`, `auth-ms`, `core-ms` modular y `apps/web` Next.js, con PostgreSQL + Prisma 7, Docker Compose y CI/CD similar a MasterHub.
+  2. Roadmap de 6 sprints × 2 semanas (~12 semanas) y backlog preliminar de 158 SP, con ETL Mongo → PostgreSQL, criterios Gherkin, riesgos y definición de Done.
+  3. Decisiones D1–D6 para El Señor; la D5 (rendimientos garantizados) queda como compuerta legal bloqueante antes de producción.
 
 ## [2026-12-01] feat/el-cuadre-sprint-1 | Arranque del Proyecto en Desktop (`el-cuadre`) & Sprint 1 (Bot Multimodal + Inbox)
 - **Áreas**: 🚀 proyectos, 💰 finanzas (bitácora en `2brain`, código en `C:\Users\vmontoyaMG\Desktop\el-cuadre`)
