@@ -231,4 +231,4 @@ Verificado en el historial completo de los clones locales:
 
 **Conclusión**: en lo visible, **SeprestaApp no es un repositorio separado**: es la etapa/rebranding del par `Invst-smartops-api` + `Invst-smartops-front` entre el 24 y el 26 de noviembre de 2025. El nombre del paquete no es solo una herencia: el renombrado está en el historial de este mismo repositorio. Queda pendiente revisar en vivo los repos privados no clonados (`Admin_SmartOps`, `Profile-public-smartops`, `API_V3`) con credenciales de GitHub.
 
-**Plan de ejecución propuesto**: [[invst-smartops-nx-docker-plan|Plan Akatsuki: INVST SmartOps → Monorepo Nx + Docker]] (6 sprints, 158 SP).
+**Plan de ejecución propuesto**: [[seprestapp-nx-docker-plan|Plan Akatsuki: Seprestapp → Monorepo Nx + Docker]] (6 sprints, 158 SP).

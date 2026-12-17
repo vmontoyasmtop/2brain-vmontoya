@@ -48,7 +48,7 @@ Página principal para el seguimiento de **Proyectos de Programación e Iniciati
 ### 🌐 Sitios Web Corporativos & Portales
 - [[webcastro|Proyecto: WebCastro]]: Sitio web con CMS Headless (Payload CMS 3, Next.js 16, PostgreSQL).
 - [[smartops-ve|Proyecto: SmartOps VE]]: Portal corporativo y cloud services (Next.js 15, Firebase Functions, GCP).
-  - [[invst-smartops-nx-docker-plan|Plan Akatsuki: INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker]]: Migración y actualización de la plataforma de préstamos e inversiones.
+  - [[seprestapp-nx-docker-plan|Plan Akatsuki: Seprestapp → Monorepo Nx + Docker]]: Migración y actualización de la plataforma de préstamos e inversiones.
 
 ### 🛠️ Infraestructura & Microservicios
 - [[api-gateway|Proyecto: API Gateway Core]]: Gateway de ruteo base y almacenamiento S3 (NestJS 11, AWS S3 SDK).

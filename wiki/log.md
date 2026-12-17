@@ -3,7 +3,7 @@ title: "📜 Registro de Actividad (Log Chronological)"
 type: "log"
 area: "log"
 created: 2026-09-11
-updated: 2026-12-16
+updated: 2026-12-17
 tags:
   - 
 ---
@@ -12,26 +12,90 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
-## [2026-12-16] chore/plan-pushed | Plan INVST SmartOps subido a GitHub para trabajo remoto
+## [2026-12-17] handover/seprestapp | Gestión guardada; mañana: llevar la demo legacy al monorepo
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Resumen Ejecutivo**:
+  1. Guardada la gestión de la sesión en [[seprestapp-demo-y-siguiente-paso]]: renombre a Seprestapp, stack Docker, D1, demo legacy `:3100` con Pain/Itachi/Orochimaru, 38 capturas limpias y ruta de migración.
+  2. **Próxima jornada**: mejorar el monorepo Seprestapp para incorporar el frontend de la demo; arrancar S1 + S5 en `apps/web` (shell/auth/dashboard → pools → préstamos → depósito/retiro → admin). La demo legacy (`:3100` + API `:5000` + Mongo `:27018`) es referencia visual, **no** el monorepo; el monorepo es `:3005`/`:3000`.
+  3. Pendientes de firma: D2 (recomendado PostgreSQL+Prisma), D8 (recomendado performance manual), O/DC, contención legacy y repo remoto. G0 sigue en NO-GO.
+  4. Estado: stack `seprestapp` healthy; parche local de login-loop documentado; plan de migración en `raw/proyectos/repos/seprestapp/docs/frontend-legacy-demo-migration-plan.md` (untracked en el proyecto, sin push).
+
+## [2026-12-17] demo/frontend-legacy | Demo del frontend legacy visible y ruta de migración a apps/web
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Agentes**: ☁️ Pain (coordinación), 👁️ Itachi (frontend y plan), 🐍 Orochimaru (API legacy, Mongo y seed), 🤵 ALFRED (Docker, API/front persistentes y verificación)
+- **Resumen Ejecutivo**:
+  1. El Señor pidió ver el frontend que ya existía; Pain desplegó a Itachi y Orochimaru y cerró task-10. Demo local aislada: front legacy `http://localhost:3100`, API legacy `http://localhost:5000`, Mongo `127.0.0.1:27018`/`smartops_demo`; stack nuevo `seprestapp` intacto.
+  2. Seed demo: users 9, pools 2, investments 6, loans 4, tx 12, notifications 14; verificación API 35/35. Credenciales demo: `admin@smartops.com/admin123456`, `carlos.investor@smartops.com/investor123`, `juan.poolmanager@smartops.com/poolmanager123`.
+  3. Detectado y corregido localmente un bucle de 401 del legacy (`UserBalanceProvider` consultaba `/api/users/balance` sin token); parche acotado a la demo (`front-demo-login-loop.patch`), no aplicado a producción. Re-captura limpia: 38 PNG, 3 roles, 18/20 rutas 200; 2×500 reales (`/investments`, `/investor/notifications`).
+  4. Plan de migración del frontend en `raw/proyectos/repos/seprestapp/docs/frontend-legacy-demo-migration-plan.md` (sin commit/push; no toca G0 ni plan v1.1).
+  5. G0 sigue en NO-GO; S1 en espera de firma. D2 (PostgreSQL+Prisma) y D8 (performance manual atestiguada) quedan recomendados para decisión de El Señor.
+
+## [2026-12-16] fix/seprestapp-stack | Stack Seprestapp levantado con Docker
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Responsable**: 🤵 ALFRED (con base técnica de Orochimaru/Kakuzu, Akatsuki)
+- **Resumen Ejecutivo**:
+  1. Corregido el build de imágenes API: `externalDependencies` en los webpack de `api-gateway`, `auth-ms` y `core-ms` para empaquetar las libs `@seprestapp/*`; commit local `828a05a`.
+  2. `docker compose --profile apps up -d --build` dejó levantados `seprestapp-api-gateway` (3000), `seprestapp-auth-ms` (3001), `seprestapp-core-ms` (3002), `seprestapp-web` (3005), `seprestapp-postgres` (5432) y `seprestapp-mailpit` (8025), todos healthy.
+  3. Verificados `GET /health`, `/ready` y la web en 200; `auth_db` y `core_db` existen en PostgreSQL.
+  4. G0 sigue pendiente de firma D2–D8/O/DC y de autorización de contención; S1 permanece en espera.
+
+## [2026-12-16] chore/rebrand | Proyecto renombrado a Seprestapp; Docker local levantado
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Orquestación**: 🤵 ALFRED con el equipo Akatsuki (Pain, Orochimaru, Kakuzu, Itachi y Sasori)
+- **Resumen Ejecutivo**:
+  1. Renombrado el proyecto de INVST SmartOps a **Seprestapp** (`seprestapp`): carpeta `raw/proyectos/repos/seprestapp`, plan `wiki/proyectos/seprestapp-nx-docker-plan.md`, scope npm `@seprestapp`, Docker/Compose, README y documentación; commit local `9cea5ec` (sin remoto ni push).
+  2. **D1 resuelto por El Señor**: nombre Seprestapp; dominio y correo pendientes. Actualizados los decisions-log de ADR y G0, el acta y el checklist G0.
+  3. Docker Desktop operativo: `docker compose config` dev/prod OK; `docker compose up -d` levantó `seprestapp-postgres` (auth_db/core_db) y `seprestapp-mailpit`, ambos healthy.
+  4. Verificación tras el rebrand: `npm install --ignore-scripts`, Prettier, `tsc --noEmit`, ESLint y las 15 configuraciones Jest (26 pruebas) OK. `npm audit` reporta 46 vulnerabilidades (43 moderadas, 2 altas, 1 crítica) a revisar en S1/S7.
+  5. G0 sigue **NO-GO** por D2–D8, O-01…O-11, DC-01…DC-12, C-01…C-03 y contención legacy; S1 en espera.
+
+## [2026-12-16] feat/seprestapp-s0 | Sprint 0 completado por Akatsuki; G0 en NO-GO
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Agentes Responsables**: ☁️ Pain, 🐍 Orochimaru, 🖤 Kakuzu, 👁️ Itachi & 🦂 Sasori (solo Akatsuki)
+- **Resumen Ejecutivo**:
+  1. Creado el monorepo Nx 23.3.3 `seprestapp` en `raw/proyectos/repos/seprestapp` (zona ignorada por 2brain): apps `api-gateway`, `auth-ms`, `core-ms` y `web`; 11 libs; Docker base y CI; commits `0d24d1f`, `e25b00b` y `f0e2aa1`; sin remoto ni push.
+  2. Entregados ADRs 001–008, paridad API (75/75 endpoints), paridad Frontend (20 pantallas), inventario/plan ETL y seguridad/contención; 27 documentos versionados en `docs/`; acta, checklist y decisions-log en `docs/g0/`.
+  3. S0 técnico en GO, pero **G0 en NO-GO**: pendientes D1–D8, O-01…O-11, DC-01…DC-12, C-01…C-03, contención legacy no ejecutada, perfilado ETL sin snapshot y rebalanceo de capacidad S1–S4. S1 no inicia.
+  4. Verificaciones: Prettier, tipos y ESLint OK; Jest 15/15 suites y 26/26 pruebas reportadas; `nx` local bloqueado por WDAC de Windows; Docker Desktop apagado; validar en CI Linux/Docker.
+  5. Enlazado al plan [[seprestapp-nx-docker-plan]]; actualizada la tarea de [[life-dashboard]] para la sesión G0.
+
+## [2026-12-16] plan/seprestapp-v1.1 | Plan Seprestapp actualizado a v1.1 tras revisión de Pain
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Agentes Responsables**: ☁️ **Pain** (revisión) & 🤵 **ALFRED** (aplicación)
+- **Resumen Ejecutivo**:
+  1. Aplicada la revisión de Pain al plan [[seprestapp-nx-docker-plan]]: línea base corregida (20 `page.js` / 19 con contenido, Node 20 actual, 9 routers / 75 endpoints + `binances`, rate limiting no montado, fechas Sepresta), front parcialmente funcional y reglas heredadas documentadas.
+  2. Añadidas la matriz P0/P1/OUT, la lista **NO MIGRAR**, decisiones **D1–D8**, compuertas **G0/G1/G5/G6** y el sprint de cutover. Backlog reestructurado a **9 sprints + hipercuidado, 245 SP** (rango 225–245; recalibración en G0).
+  3. Actualizados [[index]] y la tarea de [[life-dashboard]] (Sprint 0 bloqueado hasta G0). No se inició el Sprint 0, no se tocaron repos de código, no se crearon tareas ClickUp y no se hizo push.
+
+## [2026-12-15] query/seprestaapp-origen | Verificación del rastro de SeprestaApp en los repos SmartOps
+- **Áreas**: 🚀 `proyectos`, 💻 `programacion`
+- **Agente Responsable**: 🤵 **ALFRED**
+- **Resumen**:
+  1. Verificado en los clones locales (historial completo) que `Invst-smartops-api` pasó de `smartops-invs` a `sepresta-app-api` el **2025-11-24** (commit `759c416`), con Swagger y Docker renombrados a Sepresta.app.
+  2. `Invst-smartops-front` incorporó el branding Sepresta.app el **2025-11-24** (commit `38845e5`) y conserva los módulos de préstamos; último commit de ambos: **2025-11-26**.
+  3. Conclusión: SeprestaApp fue una etapa/rebranding del par Invst-smartops, no un repo separado (en lo visible). Pendiente: verificación en vivo de repos privados no clonados, que requiere credenciales de GitHub.
+  4. Documento actualizado: [[smartops-github-audit-pain]].
+
+## [2026-12-16] chore/plan-pushed | Plan Seprestapp subido a GitHub para trabajo remoto
 - **Áreas**: 🚀 `proyectos`
 - **Agente Responsable**: 🤵 **ALFRED**
 - **Acciones**:
-  1. Subidos el plan [[invst-smartops-nx-docker-plan]] y la auditoría [[smartops-github-audit-pain]] a `origin/master` para acceso desde el equipo de trabajo.
+  1. Subidos el plan [[seprestapp-nx-docker-plan]] y la auditoría [[smartops-github-audit-pain]] a `origin/master` para acceso desde el equipo de trabajo.
   2. Actualizados los enlaces en [[index]], [[pilar-proyectos]] y [[life-dashboard]].
   3. Pendiente de El Señor: confirmar D1–D6 antes de arrancar el Sprint 0 el 2026-12-16.
 
-## [2026-12-15] chore/plan-saved | Plan INVST SmartOps guardado para ejecución el 2026-12-16
+## [2026-12-15] chore/plan-saved | Plan Seprestapp guardado para ejecución el 2026-12-16
 - **Áreas**: 🚀 `proyectos`
 - **Agente Responsable**: 🤵 **ALFRED**
 - **Acciones**:
-  1. Guardado el plan [[invst-smartops-nx-docker-plan]] en `wiki/proyectos/` y enlazado en [[life-dashboard]] como pendiente de la próxima jornada (16-dic-2026).
+  1. Guardado el plan [[seprestapp-nx-docker-plan]] en `wiki/proyectos/` y enlazado en [[life-dashboard]] como pendiente de la próxima jornada (16-dic-2026).
   2. Pendiente de El Señor: confirmar D1–D6 antes de arrancar el Sprint 0.
 
-## [2026-12-15] plan/invst-smartops-nx-docker | Plan Akatsuki: INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker
+## [2026-12-15] plan/seprestapp-nx-docker | Plan Akatsuki: Seprestapp (Sepresta.app) → Monorepo Nx + Docker
 - **Áreas**: 🚀 `proyectos`, 💻 `programacion`
-- **Agentes Responsables**: ☁️ Pain, 🐍 Orochimaru, 💍 Frodo & 🤵 ALFRED
+- **Agentes Responsables**: ☁️ Pain, 🐍 Orochimaru & 🤵 ALFRED
 - **Resumen Ejecutivo**:
-  1. Creado el plan [[invst-smartops-nx-docker-plan]]: monorepo Nx 23 + npm workspaces, `api-gateway`, `auth-ms`, `core-ms` modular y `apps/web` Next.js, con PostgreSQL + Prisma 7, Docker Compose y CI/CD similar a MasterHub.
+  1. Creado el plan [[seprestapp-nx-docker-plan]]: monorepo Nx 23 + npm workspaces, `api-gateway`, `auth-ms`, `core-ms` modular y `apps/web` Next.js, con PostgreSQL + Prisma 7, Docker Compose y CI/CD similar a MasterHub.
   2. Roadmap de 6 sprints × 2 semanas (~12 semanas) y backlog preliminar de 158 SP, con ETL Mongo → PostgreSQL, criterios Gherkin, riesgos y definición de Done.
   3. Decisiones D1–D6 para El Señor; la D5 (rendimientos garantizados) queda como compuerta legal bloqueante antes de producción.
 

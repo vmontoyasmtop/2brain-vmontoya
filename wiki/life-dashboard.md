@@ -19,8 +19,9 @@ Tablero de control ejecutivo para **Victor Montoya** en **Master Group**, concen
 
 ## ⚡ Estado de Proyectos y Enfoque Activo (Noviembre 2026)
 
-### 📅 Próxima Jornada (16-Dic-2026)
-- [ ] ☁️ **Arrancar Sprint 0 de INVST SmartOps (Sepresta.app) → Monorepo Nx + Docker** — [[invst-smartops-nx-docker-plan]]: confirmar D1–D6, crear repo privado `invst-smartops`, scaffold Nx, Docker base, CI, ADR, matriz de paridad y plan ETL.
+### 📅 Próxima Jornada (17-Dic-2026)
+- [ ] 🛠️ **Mejorar el monorepo Seprestapp para incorporar el frontend de la demo legacy** — [[seprestapp-nx-docker-plan]] / [[seprestapp-demo-y-siguiente-paso]]: el stack nuevo corre en `:3005` (esqueleto S0); la UI de referencia está en la demo legacy `:3100` (Pain/Itachi/Orochimaru). Arrancar **S1 + S5** (shell/auth/dashboard → pools → préstamos → depósito/retiro → admin) sobre `/api/v1`; plan: `raw/proyectos/repos/seprestapp/docs/frontend-legacy-demo-migration-plan.md`.
+- [ ] ☁️ **Sesión G0 de Seprestapp — firmar D2–D8, O-01…O-11, DC-01…DC-12 y C-01…C-03; autorizar contención** — [[seprestapp-nx-docker-plan]]: D1 definido (Seprestapp); revisar `raw/proyectos/repos/seprestapp/docs/g0/`. S0 técnico en GO, Docker local levantado; S1 en espera hasta cerrar G0.
 
 ### 🔔 Recordatorios y Bloques Agendados (Alertas Push 15 min antes)
 - [ ] **04-Nov 08:00 PM** — 🦈 **Sesión Nocturna SmartOps / El Cuadre Marchador Mobile (US-19)** ([Evento en Google Calendar `t50op5t36grfs632jin8o46074`](https://www.google.com/calendar/event?eid=dDUwb3A1dDM2Z3JmczYzMmppbjhvNDYwNzQgdm1vbnRveWEuc21hcnRvcHN2ZUBt) | [Subtarea ClickUp `86bcxuxe1`](https://app.clickup.com/t/86bcxuxe1)): Continuar implementación de las **8 pantallas móviles generadas en Google Stitch** (4 vistas de POS Móvil: Venta en Pasillo, Pesaje Criollo *"Dame X Bs/$"*, Ticket & Marchar a Caja Principal y Cobro Móvil con Pago Móvil QR; + 4 vistas Operativas: Escáner por Cámara, Marcado Bimoneda `$/Bs`, Recepción/Conteo Offline-First SQLite y Cola de Etiquetas Bluetooth `50x30mm`) junto a **Kisame** (Flutter) y **Kakuzu** (NestJS LAN Sync).
