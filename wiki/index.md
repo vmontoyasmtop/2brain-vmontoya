@@ -84,7 +84,9 @@ Catálogo central de **2brain** (Optimizado para VS Code + Foam), organizado fí
 ### 🚀 3. Proyectos (Software Independiente)
 - [[pilar-proyectos|Área Proyectos - Software Independiente]]: Índice general de proyectos.
 - [[flujo-cero-finanzas-personales|Proyecto: El Cuadre (Zero-Friction Cashflow)]]: Ecosistema de control financiero personal y familiar móvil sin fricción (fijos vs. variables, multimoneda USD/VES/USDT y registro por audio/bot).
-  - [[el-cuadre-plan-desarrollo|Plan de Desarrollo (Pain): El Cuadre — Tu Flow Personal]]: 5 Épicas, 13 Historias de Usuario Gherkin (52 SP), 3 Micro-Sprints (10 días MVP) y compuerta de validación de 21 días.
+  - [[el-cuadre-plan-desarrollo|Plan de Desarrollo (Pain & Aragorn): El Cuadre — Tu Flow Personal]]: 5 Épicas, 13 Historias de Usuario Gherkin (52 SP), hoja de ruta de 5 Fases (incluyendo Reportes y Creación Manual opcional).
+  - [[el-cuadre-personal-stitch-ui|Diseño UI/UX en Google Stitch (Tauriel): El Cuadre Personal]]: Proyecto Stitch (`15625197969109401886`), 3 pantallas oficiales descargadas (PNG + HTML) y Design Tokens Dark Mode.
+  - 🎨 [`el-cuadre-personal-tauriel-prototype.html`](file:///c:/Users/vmontoyaMG/Desktop/2brain/wiki/proyectos/prototipos/el-cuadre-personal-tauriel-prototype.html): Prototipo UI/UX interactivo en Dark Mode (Tauriel) con vistas de Inicio (Margen Libre), Captura Manual (&lt; 2s) y Estadísticas Minimalistas.
   - [[el-cuadre-viabilidad-negocio-y-stack-flutter|Estudio de Viabilidad, Negocio & Stack Flutter: El Cuadre]]: Veredicto comercial de Tobi (Micro-SaaS Bot-First, pricing, validación 21 días) y arquitectura Flutter offline-first de Kisame (Drift/SQLite, Riverpod, `Decimal`/`Money`, `home_widget`).
   - [[analisis-rea-chekea-control-financiero-sin-friccion|Benchmark REA: Chekea (Cheqea)]]: Deconstrucción de arquitectura y análisis de rentabilidad/mercado de aplicaciones financieras.
 - [[brotapp|Proyecto: Brotapp]]: App móvil en React Native & Expo SDK 57.

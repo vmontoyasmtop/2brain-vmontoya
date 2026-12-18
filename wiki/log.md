@@ -12,6 +12,38 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
+## [2026-12-07] chore/alfred-craft-anything-y-limpieza-skills | Integración de Craft Anything (MCP) + Auditoría y Consolidación del Sistema Multiagente
+- **Áreas**: 💻 programacion, 🚀 proyectos
+- **Agentes Responsables**: 🤵 **ALFRED (`alfred-butler`)** & 🧙‍♂️ **Grandalf**
+- **Resumen Ejecutivo**:
+  - **Protocolo Study → Build → Check → Refine**: Actualizada la skill `.agents/skills/rea-reverse-engineering/SKILL.md` incorporando modos explícitos (`Clean-Room` vs `Deep`), capturas multi-viewport, *Obligation Ledger* funcional y Circuit Breaker de 3 rondas.
+  - **Instalación y Registro de Craft Anything v0.6.1**: Descargado binario portable para Windows (`C:\Users\vmontoyaMG\tools\craft-anything\craft-anything-0.6.1-windows-x64-portable\`), validado con `craft-anything-cli doctor` (`healthy: true`) y registrado como servidor MCP + skill en **Antigravity** y **Gemini CLI** para operar junto a **REA**.
+  - **Limpieza y Enriquecimiento del Inventario de Skills**:
+    - Eliminadas 5 skills genéricas sin temática (`backend-js`, `frontend-ui`, `project-manager`, `it-support` en local y `agile-coach` en global).
+    - Unificados **Kakashi** (`kakashi-sensei`) y **Tauriel** (`tauriel-design`) en sus versiones canónicas globales.
+    - Enriquecido `C:\Users\vmontoyaMG\.agents\skills\alfred-butler\SKILL.md` con flujos de `2brain` (`INGEST`, `QUERY`), estándar nativo de Google Docs con Banner y regla de delegación real (`invoke_subagent`), eliminando los 10 alias cortos duplicados de ALFRED y la Comunidad del Anillo en `2brain/.agents/skills/`.
+    - Movidas las 13 skills idénticas de **Akatsuki** hacia `C:\Users\vmontoyaMG\.gemini\config\plugins\akatsuki-studio\skills\` y eliminadas sus copias duplicadas en `2brain/.agents/skills/`.
+  - **Estado final verificado**: `17` skills locales en `2brain/.agents/skills/`, `31` skills globales en `~/.agents/skills/` y `13` skills encapsuladas en el plugin `akatsuki-studio`.
+  - **Proyecto Visual `Agent Realm` (`proyectos/agent-realm/`)**:
+    - Construido mediante subagentes reales (`research`, `gimli`, `legolas`) con backend SSE en Node.js (`http://localhost:4310`) leyendo `transcript.jsonl` en vivo y frontend React + Vite + Tailwind v4 (`http://localhost:5173`) con dos reinos (*Tierra Media & Mansión ALFRED* + *Guarida Akatsuki*).
+    - Reemplazado `kakashi-sensei` por **Radagast (`radagast-mobile`)** en la Comunidad del Anillo para mantener coherencia 100 % con el universo de El Señor de los Anillos / El Hobbit.
+    - Integrados los primeros 3 avatares caricatura 3D generados con Gemini (`grandalf-tech-lead.jpg`, `frodo-devops.jpg`, `alfred-butler.jpg`) en `web/public/avatars/`; los avatares restantes quedan pendientes tras alcanzar límite temporal de cuota (`HTTP 429`, reinicio en ~5h).
+
+## [2026-12-06] feat/el-cuadre-stitch-y-flutter-fase-1 | Diseño en Google Stitch (Tauriel) & Núcleo Flutter Offline-First (Kisame)
+- **Áreas**: 🚀 proyectos, 💰 finanzas (bitácora en `2brain`, app móvil en `C:\Users\vmontoyaMG\Desktop\el-cuadre\mobile`)
+- **Agentes Responsables**: 🌿 **Tauriel (`tauriel-stitch-exec`)**, 🦈 **Kisame (`kisame-flutter-exec`)** & 🤵 **ALFRED**
+- **Resumen Ejecutivo**:
+  - **Google Stitch (Tauriel)**: Creado proyecto `El Cuadre Personal` (`projects/15625197969109401886`) con las 3 pantallas oficiales (Inicio Margen Libre, Registro Rápido Manual y Reportes Minimalistas), activos PNG/HTML descargados en `wiki/proyectos/assets/` y documentación en `wiki/proyectos/el-cuadre-personal-stitch-ui.md`.
+  - **Flutter Fase 1 (Kisame)**: Inicializado proyecto `el_cuadre_app` en `C:\Users\vmontoyaMG\Desktop\el-cuadre\mobile` con `flutter_riverpod 3.5.0`, `drift 2.35.4`, `decimal 3.2.7`, Value Object `Money` (`int` escalado `x 10_000`, cero `double`), esquema SQLite ACID (`Movements`, `RecurringRules`, `ExchangeRatesCache`), `CashflowCalculator`, `app_theme.dart` (Dark Mode Tauriel), `home_screen.dart`, `quick_add_sheet.dart` y suite de tests en `test/money_and_cashflow_test.dart`.
+
+## [2026-12-06] feat/el-cuadre-plan-aragorn-tauriel | Plan Integrado de Aragorn (Reportes + Manual) & Prototipo UI/UX de Tauriel
+- **Áreas**: 🚀 proyectos, 💰 finanzas (exclusivamente en `2brain` personal)
+- **Agentes Responsables**: ⚔️ **Aragorn (`aragorn`)**, 🌿 **Tauriel (`tauriel-design`)** & 🤵 **ALFRED**
+- **Resumen Ejecutivo**:
+  - **Aragorn** estructuró la hoja de ruta en 5 Fases integrando el Bot Multimodal ya completado (Sprint 1, 7/7 tests OK) con el Núcleo Offline-First Flutter (`drift` + `Money` `int` escalado), Sincronización Inbox, Creación Manual opcional (`< 2s`) y el nuevo módulo de **Reportes y Estadísticas Minimalistas** (`reports_dao.dart` + `reports_screen.dart` con máx. 4 bloques y taxonomía cerrada de 6–8 categorías).
+  - **Tauriel** diseñó y materializó el prototipo interactivo HTML/Tailwind en `wiki/proyectos/prototipos/el-cuadre-personal-tauriel-prototype.html` (Dark Mode *Master Black `#0c0d10`* + *Esmeralda `#10B981`* + *JetBrains Mono*, 3 vistas navegables: Inicio, Registro Manual ergonómico y Reportes).
+  - Indexado en `wiki/index.md`.
+
 ## [2026-12-01] feat/el-cuadre-sprint-1 | Arranque del Proyecto en Desktop (`el-cuadre`) & Sprint 1 (Bot Multimodal + Inbox)
 - **Áreas**: 🚀 proyectos, 💰 finanzas (bitácora en `2brain`, código en `C:\Users\vmontoyaMG\Desktop\el-cuadre`)
 - **Agentes Responsables**: 🖤 **Kakuzu**, 💀 **Hidan** & 🤵 **ALFRED**
