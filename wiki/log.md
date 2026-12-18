@@ -12,6 +12,15 @@ tags:
 
 Este archivo registra cronológicamente todas las operaciones de Ingesta (`ingest`), Consultas Guardadas (`query`) y Mantenimiento (`lint`) ejecutadas sobre la wiki.
 
+## [2026-12-17] propuesta/seprestapp-comercial | Tres opciones de cobro para presentar al socio
+- **Áreas**: 🚀 `proyectos`, 💰 `finanzas`
+- **Agente**: 🤵 ALFRED
+- **Resumen Ejecutivo**:
+  1. Creada [[seprestapp-propuesta-comercial]] con tres opciones para presentar al socio, todas con techo de **USD 20,000** en efectivo y **sin equity** (opción de socio operativo descartada por El Señor).
+  2. **A — Fee fijo:** $20,000 (40% inicial, 8 pagos quincenales de $1,250 y 10% retenido). **B — Fee medio + %:** $9,000 + 10% de ingresos netos por 24 meses. **C — Fee bajo + %:** $5,000 + 12% de ingresos netos por 36 meses.
+  3. Base del porcentaje: solo comisiones/fees/spreads, sin depósitos ni capital; incluye reporte y auditoría. Recomendación: A si el socio puede pagar fijo; C si necesita poca caja inicial; B como punto intermedio.
+  4. Enlazada en [[index]], [[seprestapp-nx-docker-plan]] y [[life-dashboard]] como tarea para presentar al socio.
+
 ## [2026-12-17] handover/seprestapp | Gestión guardada; mañana: llevar la demo legacy al monorepo
 - **Áreas**: 🚀 `proyectos`, 💻 `programacion`
 - **Resumen Ejecutivo**:

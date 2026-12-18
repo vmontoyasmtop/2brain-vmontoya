@@ -42,7 +42,7 @@ tags:
 **Revisión aplicada**: 2026-12-16
 **Estado**: Plan v1.1 revisado por Pain. **Sprint 0 completado** por Akatsuki (32 SP; commits del proyecto `0d24d1f`, `e25b00b`, `f0e2aa1`, `9cea5ec`, `828a05a`); **D1 definido como Seprestapp** (repo `seprestapp`); stack Docker local healthy (`:3005` web esqueleto, `:3000` gateway, `:3001` auth, `:3002` core); **demo legacy de referencia** en `:3100` (no es el monorepo); **G0 en NO-GO** por D2–D8/O/DC y contención legacy pendientes.
 
-**Siguiente foco (2026-12-17)**: llevar el frontend de la demo legacy al monorepo (S1 + S5), ver [[seprestapp-demo-y-siguiente-paso]] y `docs/frontend-legacy-demo-migration-plan.md`.
+**Siguiente foco (2026-12-17)**: llevar el frontend de la demo legacy al monorepo (S1 + S5), ver [[seprestapp-demo-y-siguiente-paso]] y `docs/frontend-legacy-demo-migration-plan.md`. Propuesta comercial para el socio: [[seprestapp-propuesta-comercial]].
 **Duración estimada**: 9 sprints × 2 semanas (~18 semanas) + hipercuidado (1–2 semanas).
 **Esfuerzo preliminar**: 245 SP (extremo alto del rango 225–245 de Pain; se recalibra en G0).
 **Versión anterior**: 158 SP / 6 sprints (v1.0; reestimación invalidada por la revisión de Pain).
