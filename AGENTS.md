@@ -67,15 +67,16 @@ El usuario es un profesional multidisciplinario. Para facilitar el trabajo de lo
 
 | Subagente | Archivo de Especificación | Área Principal |
 | :--- | :--- | :--- |
-| 📥 **Ingestor** | [`agents/ingestor.md`](agents/ingestor.md) | Procesar fuentes de `raw/` a su área correspondiente en `wiki/`. |
-| 🔍 **Synthesizer** | [`agents/synthesizer.md`](agents/synthesizer.md) | Consultas profundas, cruzamiento de datos entre áreas. |
-| 🧹 **Gardener** | [`agents/gardener.md`](agents/gardener.md) | Auditoría de enlaces rotos, notas huérfanas y orden por carpetas. |
+| 📥 **Hermione Granger** *(Ingestor)* | [`agents/ingestor.md`](agents/ingestor.md) | Procesar fuentes de `raw/` a su área correspondiente en `wiki/`. |
+| 🧪 **Severus Snape** *(Synthesizer)* | [`agents/synthesizer.md`](agents/synthesizer.md) | Consultas profundas, cruzamiento de datos entre áreas. |
+| 🌿 **Pomona Sprout** *(Gardener)* | [`agents/gardener.md`](agents/gardener.md) | Auditoría de enlaces rotos, notas huérfanas y orden por carpetas. |
 | 🎨 **Frontend UI Expert** | [`agents/frontend_ui_expert.md`](agents/frontend_ui_expert.md) | Área `programacion` & `proyectos` (React, Tailwind, CSS, UI/UX). |
 | ⚙️ **Backend JS Expert** | [`agents/backend_js_expert.md`](agents/backend_js_expert.md) | Área `programacion` & `proyectos` (Node.js, TS, APIs, DBs). |
-| ⛪ **Pastoral Assistant** | [`agents/pastoral_assistant.md`](agents/pastoral_assistant.md) | Área `ministerial` (sermones, bosquejos, exégesis bíblica). |
+| ⛪ **Albus Dumbledore** *(Pastoral)* | [`agents/pastoral_assistant.md`](agents/pastoral_assistant.md) | Área `ministerial` (sermones, bosquejos, exégesis bíblica). |
+| 🥗 **Molly Weasley** *(Wellness)* | [`agents/wellness_assistant.md`](agents/wellness_assistant.md) | Área `familiar` (menús quincenales, listas de compras, BLW Caleb). |
 | 🛠️ **IT Support Expert** | [`agents/it_support_expert.md`](agents/it_support_expert.md) | Área `trabajo` (soporte técnico Xetux, manuales, SOPs). |
-| 💰 **Finance Manager** | [`agents/finance_manager.md`](agents/finance_manager.md) | Área `finanzas` (presupuestos, cotizaciones, contabilidad). |
-| 📄 **Docs Expert** | [`agents/docs_expert.md`](agents/docs_expert.md) | Área `trabajo` & `proyectos` (Maquetación ejecutiva, clonación de plantillas con banner e informes Google Docs). |
+| 💰 **Griphook** *(Finance)* | [`agents/finance_manager.md`](agents/finance_manager.md) | Área `finanzas` (presupuestos, cotizaciones, contabilidad). |
+| 📄 **Minerva McGonagall** *(Docs)* | [`agents/docs_expert.md`](agents/docs_expert.md) | Área `trabajo` & `proyectos` (Maquetación ejecutiva, clonación de plantillas con banner e informes Google Docs). |
 | ☁️ **Akatsuki Suite** | [`agents/akatsuki.md`](agents/akatsuki.md) | Área `programacion` & `proyectos` (Suite completa de desarrollo y gestión de proyectos). |
 | ☁️ **Pain** | [`agents/pain_pm.md`](agents/pain_pm.md) | Área `proyectos` (Project Manager, Scrum Master en ClickUp & Reingeniería Inversa con REA). |
 | 🐍 **Orochimaru** | [`agents/orochimaru_arch_devops.md`](agents/orochimaru_arch_devops.md) | Área `programacion` (Chief Software Architect, Clean Architecture, DDD, Docker, K8s, CI/CD). |
